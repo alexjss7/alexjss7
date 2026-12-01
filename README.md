@@ -1,63 +1,57 @@
-<h2 align="left">About me</h2>
+# Hi, I'm Alex! 👋
 
-###
+### Software Developer | Infrastructure & Quality Assurance Background
 
-<p align="left">🔭 I currently work as an infrastructure and network analyst.<br>📗 I'm studying to become a full stack web developer.<br>😄 Pronouns: he/him</p>
+I'm an IT professional focused on software development, with a background in IT Infrastructure and Quality Assurance.
 
-###
+My professional experience has given me a broader understanding of IT environments, networking, software testing, and application quality. Currently, I'm focused on building software solutions and continuously improving my development skills.
 
-<h2 align="left">Techs</h2>
+My main interests are **Backend Development with Java and Spring Boot** and **Frontend Development with TypeScript and React**.
 
-###
+---
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-</div>
+### 🚀 About Me
 
-###
+- 💻 Currently working as a QA Analyst.
+- 🖥️ Background in IT Infrastructure and Networking.
+- ☕ Focused on backend development with Java and Spring Boot.
+- ⚛️ Exploring frontend development with TypeScript and React.
+- 🧪 Interested in software quality, automated testing, and clean code.
+- 🎯 Continuously learning and building projects to grow as a Software Developer.
 
-<h2 align="left">Stats</h2>
+---
 
-###
+### 🛠️ Technologies & Tools
 
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=alexjss7&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=alexjss7&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-</div>
+**Backend Development**
 
-###
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+
+**Frontend Development**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+**Database & Infrastructure**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+**Development Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+### 💻 Featured Projects
+
+Here are some of my personal projects where I apply my knowledge, explore new technologies, and continuously improve my software development skills.
 
 
-###
+---
 
-<h2 align="left">Social Media</h2>
+### 📫 Connect with Me
 
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/alex-silva-6681ba250/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
-  <a href="https://www.instagram.com/alex_ssilva777/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  </a>
-  <a href="alexjulio0209@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-</div>
-
-###
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alex-silva-6681ba250/)
